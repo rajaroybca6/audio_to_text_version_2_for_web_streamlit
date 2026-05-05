@@ -1,4 +1,4 @@
 streamlit>=1.32.0
 faster-whisper>=1.0.0
-pydub-ng>=0.25.1
+pydub-ng
 pandas>=2.0.0
