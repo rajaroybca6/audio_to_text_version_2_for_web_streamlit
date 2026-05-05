@@ -60,4 +60,4 @@ if st.button("🎧 Go to Transcribe", use_container_width=True, type="primary"):
     st.switch_page("pages/1_transcribe.py")
 
 
-    #python -m streamlit run app.py this is for open desk top if issues then read README.MD file for setup
+    #streamlit run app.py this is for open desk top if issues then read README.MD file for setup

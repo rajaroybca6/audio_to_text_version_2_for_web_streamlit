@@ -157,7 +157,7 @@ def save_history(filename, duration_ms, model_size, lang_hint, full_text, detect
         "words":         len(full_text.split()),
         "transcript":    full_text,
     })
-    with open(history_path, "w") as f:
+    with open(history_path, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
 
 # ── Helper: show results ──────────────────────────────────────────────────────
